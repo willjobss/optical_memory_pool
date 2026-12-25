@@ -1,0 +1,12 @@
+/build/
+/lib/
+/testbench/build/
+/testbench/results/
+*.o
+*.so
+*.so.*
+*.log
+__pycache__/
+*.py[cod]
+.env
+.env.*
